@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services Preferences - YourChoice</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    
+    <div class="container">
+        <div class="glass-card form-card">
+            <h2>🧑‍🔧 Human Services</h2>
+            
+            <form id="servicesForm">
+                <!-- Service Type -->
+                <div class="form-group">
+                    <label>Service Type</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="service" value="Online Courses" required>
+                            <span>Online courses</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="service" value="Gym">
+                            <span>Gym / Fitness</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="service" value="Beauty">
+                            <span>Beauty services</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="service" value="Repair">
+                            <span>Repair services</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="service" value="Consulting">
+                            <span>Consulting</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Decision Factor -->
+                <div class="form-group">
+                    <label>Decision Factor</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Price" required>
+                            <span>Price</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Quality">
+                            <span>Quality</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Reviews">
+                            <span>Reviews</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Convenience">
+                            <span>Convenience</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Location">
+                            <span>Location</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Booking Preference -->
+                <div class="form-group">
+                    <label>Booking Preference</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="booking" value="App" required>
+                            <span>Online app</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="booking" value="Website">
+                            <span>Website</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="booking" value="Call">
+                            <span>Direct call</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="booking" value="Walk-in">
+                            <span>Walk-in</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Satisfaction -->
+                <div class="form-group">
+                    <label>Satisfaction Importance</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="satisfaction" value="Very Important" required>
+                            <span>Very important</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="satisfaction" value="Somewhat">
+                            <span>Somewhat important</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="satisfaction" value="Not Important">
+                            <span>Not important</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit →</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

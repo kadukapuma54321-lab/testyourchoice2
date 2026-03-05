@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Preferences - YourChoice</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    
+    <div class="container">
+        <div class="glass-card form-card">
+            <h2>🎁 Gift Preferences</h2>
+            
+            <form id="giftForm">
+                <!-- General Preference -->
+                <div class="form-group">
+                    <label>What type of gift do you prefer?</label>
+                    <div class="radio-group vertical">
+                        <label class="radio-card wide">
+                            <input type="radio" name="preference" value="Personalized" required>
+                            <span>Personalized gifts</span>
+                        </label>
+                        <label class="radio-card wide">
+                            <input type="radio" name="preference" value="Tech">
+                            <span>Tech gadgets</span>
+                        </label>
+                        <label class="radio-card wide">
+                            <input type="radio" name="preference" value="Handmade">
+                            <span>Handmade items</span>
+                        </label>
+                        <label class="radio-card wide">
+                            <input type="radio" name="preference" value="Luxury">
+                            <span>Luxury items</span>
+                        </label>
+                        <label class="radio-card wide">
+                            <input type="radio" name="preference" value="Budget">
+                            <span>Budget-friendly gifts</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Price Range -->
+                <div class="form-group">
+                    <label>Price Range</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="price" value="Under 1000" required>
+                            <span>Under Rs.1000</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="price" value="1000-3000">
+                            <span>Rs.1000-3000</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="price" value="3000-5000">
+                            <span>Rs.3000-5000</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="price" value="Above 5000">
+                            <span>Above Rs.5000</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Buying Behavior -->
+                <div class="form-group">
+                    <label>Buying Behavior</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="buy" value="Online" required>
+                            <span>Online shopping</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="buy" value="In-store">
+                            <span>In-store shopping</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Occasion -->
+                <div class="form-group">
+                    <label>Occasion</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="occasion" value="Birthday" required>
+                            <span>Birthdays</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="occasion" value="Wedding">
+                            <span>Weddings</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="occasion" value="Anniversary">
+                            <span>Anniversaries</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="occasion" value="Festival">
+                            <span>Festivals</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit →</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

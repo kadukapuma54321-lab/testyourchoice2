@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Preferences - YourChoice</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    
+    <div class="container">
+        <div class="glass-card form-card">
+            <h2>👕 Clothing Preferences</h2>
+            
+            <form id="clothesForm">
+                <!-- Style Preference -->
+                <div class="form-group">
+                    <label>Style Preference</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="style" value="Casual" required>
+                            <span>Casual</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="style" value="Formal">
+                            <span>Formal</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="style" value="Streetwear">
+                            <span>Streetwear</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="style" value="Traditional">
+                            <span>Traditional</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="style" value="Sportswear">
+                            <span>Sportswear</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Price Sensitivity -->
+                <div class="form-group">
+                    <label>Price Sensitivity</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="price" value="Very Important" required>
+                            <span>Very important</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="price" value="Moderate">
+                            <span>Moderately important</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="price" value="Not Important">
+                            <span>Not important</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Brand vs Quality -->
+                <div class="form-group">
+                    <label>What matters most?</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Brand" required>
+                            <span>Brand name</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Quality">
+                            <span>Fabric quality</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Design">
+                            <span>Design</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Comfort">
+                            <span>Comfort</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Shopping Platform -->
+                <div class="form-group">
+                    <label>Shopping Platform</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="platform" value="Online" required>
+                            <span>Online</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="platform" value="Mall">
+                            <span>Shopping mall</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="platform" value="Local">
+                            <span>Small local shops</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit →</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

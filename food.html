@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Preferences - YourChoice</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    
+    <div class="container">
+        <div class="glass-card form-card">
+            <h2>🍔 Food Preferences</h2>
+            
+            <form id="foodForm">
+                <!-- Taste Preference -->
+                <div class="form-group">
+                    <label>Taste Preference</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="taste" value="Spicy" required>
+                            <span>Spicy</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="taste" value="Sweet">
+                            <span>Sweet</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="taste" value="Savory">
+                            <span>Savory</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="taste" value="Healthy">
+                            <span>Healthy</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Eating Habit -->
+                <div class="form-group">
+                    <label>Eating Habit</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="habit" value="Daily" required>
+                            <span>Daily</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="habit" value="Weekly">
+                            <span>Weekly</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="habit" value="Rarely">
+                            <span>Rarely</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Decision Factor -->
+                <div class="form-group">
+                    <label>Decision Factor</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Price" required>
+                            <span>Price</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Taste">
+                            <span>Taste</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Brand">
+                            <span>Brand</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Health">
+                            <span>Health value</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="factor" value="Packaging">
+                            <span>Packaging</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- New Product Interest -->
+                <div class="form-group">
+                    <label>New Product Interest</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="interest" value="Yes" required>
+                            <span>Yes</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="interest" value="Maybe">
+                            <span>Maybe</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="interest" value="No">
+                            <span>No</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit →</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

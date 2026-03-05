@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Details - YourChoice</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="gradient-bg"></div>
+    
+    <div class="container">
+        <div class="glass-card form-card">
+            <h2>👤 Tell Us About Yourself</h2>
+            
+            <form id="userForm">
+                <!-- Age Group -->
+                <div class="form-group">
+                    <label>Age Group</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="age" value="8-18" required>
+                            <span>8-18</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="age" value="19-25">
+                            <span>19-25</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="age" value="26-40">
+                            <span>26-40</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="age" value="40+">
+                            <span>40+</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Gender -->
+                <div class="form-group">
+                    <label>Gender</label>
+                    <div class="radio-group">
+                        <label class="radio-card">
+                            <input type="radio" name="gender" value="Male" required>
+                            <span>Male</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="gender" value="Female">
+                            <span>Female</span>
+                        </label>
+                        <label class="radio-card">
+                            <input type="radio" name="gender" value="Other">
+                            <span>Other</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Country -->
+                <div class="form-group">
+                    <label>Country</label>
+                    <select id="country" required>
+                        <option value="">Select Country</option>
+                        <option value="India">India</option>
+                        <option value="USA">USA</option>
+                        <option value="UK">UK</option>
+                        <option value="Canada">Canada</option>
+                        <option value="Australia">Australia</option>
+                    </select>
+                </div>
+
+                <!-- Region -->
+                <div class="form-group">
+                    <label>Region</label>
+                    <select id="region" required>
+                        <option value="">Select Region</option>
+                        <option value="North">North</option>
+                        <option value="South">South</option>
+                        <option value="East">East</option>
+                        <option value="West">West</option>
+                        <option value="Central">Central</option>
+                    </select>
+                </div>
+
+                <!-- Choice Selection -->
+                <div class="form-group">
+                    <label>What are you looking for?</label>
+                    <div class="choice-grid">
+                        <label class="choice-card">
+                            <input type="radio" name="category" value="gift" required>
+                            <span class="choice-icon">🎁</span>
+                            <span>Gift Ideas</span>
+                        </label>
+                        <label class="choice-card">
+                            <input type="radio" name="category" value="clothes">
+                            <span class="choice-icon">👕</span>
+                            <span>Clothing</span>
+                        </label>
+                        <label class="choice-card">
+                            <input type="radio" name="category" value="food">
+                            <span class="choice-icon">🍔</span>
+                            <span>Food</span>
+                        </label>
+                        <label class="choice-card">
+                            <input type="radio" name="category" value="services">
+                            <span class="choice-icon">🧑‍🔧</span>
+                            <span>Services</span>
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Next →</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
